@@ -28,6 +28,7 @@ export const contactQuery = groq`
   *[_type == "contactInfo"][0] {
     person,
     phone,
+    email,
     locations[] {
       name,
       mapUrl
