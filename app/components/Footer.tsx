@@ -80,7 +80,15 @@ const Footer: React.FC = () => {
             reserved.
           </p>
           <p className="mt-2 text-xs">
-            Developed by AISSMS IOIT ACM Student Chapter
+            Developed by{" "}
+            <a
+              href="https://ioit.acm.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              AISSMS IOIT ACM Student Chapter
+            </a>
           </p>
         </div>
       </div>
